@@ -1,6 +1,6 @@
 [CMakeLists](https://github.com/snipsnipsnip/yalibnkf/blob/master/cmake/CMakeLists.txt)にあるとおり、[`yalibnkf_test_external`][1]と[`yalibnkf_test_internal`][2]の二種類テストがあります。どちらもテストデータはnkf本体と同じです。
 
-[`external`][1]の方はnkf互換のコマンドラインツールで、単体ではテストは走らりません。[perlスクリプト][3]が標準入出力経由でテストします。
+[`external`][1]の方はただのnkf互換のコマンドラインツールで、単体ではテストは走りません。[perlスクリプト][3]が標準入出力経由でテストします。
 
 [`internal`][2]は単純に固定データとしてプログラム内に埋め込んであるので、実行するだけで実行して結果が読めます。
 
