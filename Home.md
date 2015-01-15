@@ -1,4 +1,5 @@
 Welcome to the yalibnkf wiki!
 
 * [[Branches]]: ブランチの方針
-* [[Tests]]: 作ったテストについて
+* [[Tests]]: 自動テストについて
+* [[Amalgamation]]: yalibnkf_amalgamated.c とは何か
