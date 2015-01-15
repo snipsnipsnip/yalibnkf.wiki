@@ -1,1 +1,1 @@
-固まっていないので、[`yalibnkf.h`](https://github.com/snipsnipsnip/yalibnkf/tree/master/yalibnkf.h)をご覧ください。
+固まっていないので、[`yalibnkf.h`](https://github.com/snipsnipsnip/yalibnkf/tree/master/yalibnkf.h)をご覧ください。ご意見募集しています。
