@@ -4,7 +4,7 @@
 
 [`internal`][2]は単純に固定データとしてプログラム内に埋め込んであるので、実行するだけで実行して結果が読めます。
 
-[`external`][1]はnkf本体の[nkf本体のtest.pl](https://github.com/snipsnipsnip/yalibnkf/blob/master/nkf/test.pl)でテストすることもできます。[pipe_test.pl][3]はWindowsだと途中でファイルのロックが刺さることが多かったので回避のため作ったものです。
+[`external`][1]はnkf本体の[nkf本体のtest.pl](https://github.com/snipsnipsnip/yalibnkf/blob/master/nkf/test.pl)でテストすることもできます。なぜかWindowsだと途中でファイルのロックが刺さることが多かったので、回避のために[pipe_test.pl][3]を作りました。
 
 C言語で読みやすくするため、テストデータは[一度変換する](https://github.com/snipsnipsnip/yalibnkf/blob/master/tools/convert_nkf_test.pl)ようにしています。変形が起こりそうで怪しい所ですが、テストスクリプトのテストスクリプトはまだ書いていません。
 
