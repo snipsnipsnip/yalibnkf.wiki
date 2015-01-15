@@ -1,0 +1,1 @@
+固まっていないので、[`yalibnkf.h`](https://github.com/snipsnipsnip/yalibnkf/tree/master/yalibnkf.h)をご覧ください。
