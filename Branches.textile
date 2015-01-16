@@ -1,6 +1,0 @@
-h3. ブランチの方針
-
-| master | (比較的)安定版です。clibでインポートできる "yalibnkf_amalgamated.c":https://github.com/snipsnipsnip/yalibnkf/blob/master/yalibnkf_amalgamated.c があります。タグはこのファイルの更新時につけます。テストは常に通ります。 |
-| devel | 作業用。yalibnkf_amalgamated.cは含みません。
-masterとは独立していますが、masterをマージしても衝突は起きないはずです。
-コンパイルが通るとは限りません。non-fastforwardな更新がされることがあります。 |
